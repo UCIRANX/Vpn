@@ -1,51 +1,51 @@
 گزارش بررسی لینک‌ها
-زمان بررسی: 2026-11-30 01:22 (تهران) | 2026-11-29 21:52 UTC
+زمان بررسی: 2026-11-30 07:07 (تهران) | 2026-11-30 03:37 UTC
 ======================================================================
 
 https://raw.githubusercontent.com/UCSubLink/UCIRANIR/refs/heads/main/output/X.txt
-  وضعیت: OK (200) - 68787 بایت
-  آخرین بروزرسانی: 2026-11-30 00:51 (تهران) | 2026-11-29 21:21 UTC
-  commit: 4c80ea6
+  وضعیت: OK (200) - 67808 بایت
+  آخرین بروزرسانی: 2026-11-30 05:29 (تهران) | 2026-11-30 01:59 UTC
+  commit: 92cf8d6
 
 https://raw.githubusercontent.com/CafeWhale/UC/refs/heads/main/output/sub.txt
-  وضعیت: OK (200) - 80901 بایت
-  آخرین بروزرسانی: 2026-11-29 16:57 (تهران) | 2026-11-29 13:27 UTC
-  commit: ef53d62
+  وضعیت: OK (200) - 110437 بایت
+  آخرین بروزرسانی: 2026-11-30 02:15 (تهران) | 2026-11-29 22:45 UTC
+  commit: e45733c
 
 https://raw.githubusercontent.com/UCIRANX/Vpn/refs/heads/main/Uciran.txt
-  وضعیت: OK (200) - 55733 بایت
-  آخرین بروزرسانی: 2026-11-29 21:30 (تهران) | 2026-11-29 18:00 UTC
-  commit: 16e9a12
+  وضعیت: OK (200) - 57795 بایت
+  آخرین بروزرسانی: 2026-11-30 03:30 (تهران) | 2026-11-30 00:00 UTC
+  commit: c02c3d2
 
 https://raw.githubusercontent.com/UCIRANX/Vpn/refs/heads/main/Uciranir.txt
-  وضعیت: OK (200) - 121545 بایت
-  آخرین بروزرسانی: 2026-11-29 21:30 (تهران) | 2026-11-29 18:00 UTC
-  commit: 8596e5d
+  وضعیت: OK (200) - 119125 بایت
+  آخرین بروزرسانی: 2026-11-30 03:30 (تهران) | 2026-11-30 00:00 UTC
+  commit: 9bf8b9f
 
 https://raw.githubusercontent.com/UCIRANX/Vpn/refs/heads/main/UcSubot.txt
-  وضعیت: OK (200) - 115486 بایت
-  آخرین بروزرسانی: 2026-11-30 00:30 (تهران) | 2026-11-29 21:00 UTC
-  commit: f038ebf
+  وضعیت: OK (200) - 117755 بایت
+  آخرین بروزرسانی: 2026-11-30 06:30 (تهران) | 2026-11-30 03:00 UTC
+  commit: 8c3c7ea
 
 https://raw.githubusercontent.com/UCIRANX/Vpn/refs/heads/main/UcAmnezia.txt
-  وضعیت: OK (200) - 599352 بایت
-  آخرین بروزرسانی: 2026-11-29 21:00 (تهران) | 2026-11-29 17:30 UTC
-  commit: 425004e
+  وضعیت: OK (200) - 599460 بایت
+  آخرین بروزرسانی: 2026-11-30 03:00 (تهران) | 2026-11-29 23:30 UTC
+  commit: b6c9ec6
 
 https://raw.githubusercontent.com/UCIRANX/Comp/refs/heads/main/UCsstp.txt
-  وضعیت: OK (200) - 2842 بایت
-  آخرین بروزرسانی: 2026-11-29 21:29 (تهران) | 2026-11-29 17:59 UTC
-  commit: 51f1a85
+  وضعیت: OK (200) - 4818 بایت
+  آخرین بروزرسانی: 2026-11-30 04:00 (تهران) | 2026-11-30 00:30 UTC
+  commit: bbae5d7
 
 https://raw.githubusercontent.com/UCIRANX/Comp/refs/heads/main/UcOvpn.txt
-  وضعیت: OK (200) - 667572 بایت
-  آخرین بروزرسانی: 2026-11-29 23:00 (تهران) | 2026-11-29 19:30 UTC
-  commit: 3b7ba10
+  وضعیت: OK (200) - 680892 بایت
+  آخرین بروزرسانی: 2026-11-30 05:37 (تهران) | 2026-11-30 02:07 UTC
+  commit: e7515b7
 
 https://raw.githubusercontent.com/UCIRANX/Comp/refs/heads/main/UcL2tp.txt
-  وضعیت: OK (200) - 1356 بایت
-  آخرین بروزرسانی: 2026-11-29 22:22 (تهران) | 2026-11-29 18:52 UTC
-  commit: 4f8f903
+  وضعیت: OK (200) - 1671 بایت
+  آخرین بروزرسانی: 2026-11-30 05:07 (تهران) | 2026-11-30 01:37 UTC
+  commit: 7da0d96
 
 https://raw.githubusercontent.com/UCIRANX/UC-Plus/refs/heads/bridges/bridges.json
   وضعیت: OK (200) - 53645 بایت
