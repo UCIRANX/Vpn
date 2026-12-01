@@ -10,3 +10,4 @@ https://raw.githubusercontent.com/UCIRANX/Comp/refs/heads/main/UcOvpn.txt
 https://raw.githubusercontent.com/UCIRANX/Comp/refs/heads/main/UcL2tp.txt
 https://raw.githubusercontent.com/UCIRANX/UC-Plus/refs/heads/bridges/bridges.json
 https://raw.githubusercontent.com/UCIRANX/UC-Plus/refs/heads/psiphon/server_list_compressed
+https://raw.githubusercontent.com/alieffe3/Mahsa/refs/heads/main/state/mahsa-state.json
